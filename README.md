@@ -32,6 +32,6 @@ The system should be scalable to handle a growing number of subscribers without 
 Ensure that the implementation follows object-oriented design principles and promotes loose coupling between the news agency and subscribers.
 
 
+<img width="1568" height="1856" alt="Observer Pattern UML Class Diagram" src="https://github.com/user-attachments/assets/56b8022f-06a7-4c29-9027-6f7e5c2eb3db" />
 
-![Uploading Observer Pattern UML Class Diagram.png…]()
 
